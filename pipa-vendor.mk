@@ -213,11 +213,22 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     audio.primary.pipa \
+    sound_trigger.primary.kona \
     liba2dpoffload_pipa \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
+    libadiertac \
+    libaudcal \
     libaudio_log_utils \
     libaudiocloudctrl \
     libaudioroute_ext \
+    libcapiv2svacnn \
+    libgcs-calwrapper \
+    libgcs-ipc \
+    libgcs \
     libresampler \
+    libssrec \
     vendor.qti.hardware.audiohalext@1.0 \
     libxlog \
     com.qti.actuator.pipa_cn3927_ov13b10 \
